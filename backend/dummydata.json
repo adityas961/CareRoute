@@ -1,0 +1,217 @@
+{
+  "app": {
+    "name": "MediCare",
+    "version": "1.0",
+    "country": "India",
+    "language": ["English", "Hindi"],
+    "disclaimer": "Medical information only. Not a replacement for professional diagnosis."
+  },
+  "conditions": [
+    {
+      "id": "D001",
+      "name": "Common Cold",
+      "symptoms": ["runny nose", "sneezing", "sore throat", "cough", "congestion"],
+      "causes": ["viral infection", "rhinovirus"],
+      "severity": "low",
+      "suggestions": ["Rest", "Drink plenty of fluids", "Maintain hygiene"],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "purpose": "Fever and pain relief",
+          "type": "OTC",
+          "warnings": ["Check liver health", "Avoid duplicate ingredients"]
+        },
+        {
+          "name": "Saline Nasal Spray",
+          "purpose": "Nasal congestion relief",
+          "type": "OTC",
+          "warnings": ["Follow product instructions"]
+        }
+      ],
+      "home_remedies": ["Warm fluids", "Salt-water gargles", "Adequate sleep"],
+      "doctor_consultation": ["Symptoms lasting over 10 days", "Persistent fever"],
+      "emergency_signs": ["Severe breathing difficulty", "Blue lips"]
+    },
+    {
+      "id": "D002",
+      "name": "Fever",
+      "symptoms": ["high temperature", "chills", "sweating", "headache", "body pain"],
+      "causes": ["viral infection", "bacterial infection", "dengue", "malaria"],
+      "severity": "moderate",
+      "suggestions": ["Monitor temperature", "Stay hydrated", "Rest"],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "purpose": "Fever relief",
+          "type": "OTC",
+          "warnings": ["Check liver health", "Follow age-appropriate instructions"]
+        }
+      ],
+      "home_remedies": ["Drink water", "Wear lightweight clothing", "Rest"],
+      "doctor_consultation": ["Fever lasting over 2-3 days", "Fever with rash"],
+      "emergency_signs": ["Seizures", "Unconsciousness", "Severe dehydration"]
+    },
+    {
+      "id": "D003",
+      "name": "Headache",
+      "symptoms": ["head pain", "forehead pressure", "nausea", "light sensitivity"],
+      "causes": ["stress", "dehydration", "lack of sleep", "migraine"],
+      "severity": "low",
+      "suggestions": ["Drink water", "Rest", "Maintain regular sleep"],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "purpose": "Mild headache relief",
+          "type": "OTC",
+          "warnings": ["Check liver health", "Avoid excessive use"]
+        }
+      ],
+      "home_remedies": ["Cool compress", "Quiet room", "Hydration"],
+      "doctor_consultation": ["Frequent headaches", "Worsening pain"],
+      "emergency_signs": ["Sudden severe headache", "Weakness", "Speech difficulties"]
+    },
+    {
+      "id": "D004",
+      "name": "Acidity",
+      "symptoms": ["heartburn", "burning sensation", "sour taste", "bloating"],
+      "causes": ["acid reflux", "large meals", "spicy foods"],
+      "severity": "low",
+      "suggestions": ["Eat smaller meals", "Avoid lying down after eating"],
+      "medicines": [
+        {
+          "name": "Antacid",
+          "purpose": "Temporary heartburn relief",
+          "type": "OTC",
+          "warnings": ["Check kidney health", "Check medicine interactions"]
+        }
+      ],
+      "home_remedies": ["Eat smaller portions", "Stay upright after meals"],
+      "doctor_consultation": ["Frequent heartburn", "Difficulty swallowing"],
+      "emergency_signs": ["Chest pain with sweating", "Chest pain with breathing difficulty"]
+    },
+    {
+      "id": "D005",
+      "name": "Diarrhea",
+      "symptoms": ["loose stools", "abdominal cramps", "nausea", "dehydration"],
+      "causes": ["viral infection", "food contamination", "bacterial infection"],
+      "severity": "moderate",
+      "suggestions": ["Maintain hydration", "Monitor urine output"],
+      "medicines": [
+        {
+          "name": "ORS",
+          "purpose": "Replace fluids and electrolytes",
+          "type": "OTC",
+          "warnings": ["Prepare according to packet instructions"]
+        }
+      ],
+      "home_remedies": ["ORS", "Bananas", "Rice", "Safe drinking water"],
+      "doctor_consultation": ["Blood in stool", "Persistent vomiting"],
+      "emergency_signs": ["Severe dehydration", "Fainting", "Confusion"]
+    },
+    {
+      "id": "D006",
+      "name": "Constipation",
+      "symptoms": ["hard stools", "straining", "bloating", "abdominal discomfort"],
+      "causes": ["low fiber", "insufficient water", "lack of exercise"],
+      "severity": "low",
+      "suggestions": ["Increase fiber", "Drink water", "Exercise"],
+      "medicines": [
+        {
+          "name": "Psyllium Husk",
+          "purpose": "Fiber supplementation",
+          "type": "OTC",
+          "warnings": ["Take with sufficient water", "Check swallowing difficulties"]
+        }
+      ],
+      "home_remedies": ["Fruits", "Vegetables", "Whole grains", "Walking"],
+      "doctor_consultation": ["Persistent constipation", "Unexplained weight loss"],
+      "emergency_signs": ["Severe abdominal pain", "Vomiting with abdominal swelling"]
+    },
+    {
+      "id": "D007",
+      "name": "Migraine",
+      "symptoms": ["throbbing headache", "nausea", "vomiting", "light sensitivity"],
+      "causes": ["genetics", "stress", "hormonal changes", "sleep disturbances"],
+      "severity": "moderate",
+      "suggestions": ["Maintain a headache diary", "Identify triggers", "Sleep regularly"],
+      "medicines": [
+        {
+          "name": "Migraine-specific medication",
+          "purpose": "Migraine attack treatment",
+          "type": "Prescription",
+          "warnings": ["Requires clinician assessment", "Check drug interactions"]
+        }
+      ],
+      "home_remedies": ["Rest in a dark room", "Cool compress", "Hydration"],
+      "doctor_consultation": ["Frequent attacks", "Increasing severity"],
+      "emergency_signs": ["Sudden severe headache", "Weakness", "Vision loss"]
+    },
+    {
+      "id": "D008",
+      "name": "Allergic Rhinitis",
+      "symptoms": ["sneezing", "itchy nose", "runny nose", "watery eyes"],
+      "causes": ["dust", "pollen", "pet dander", "mold"],
+      "severity": "low",
+      "suggestions": ["Identify allergens", "Keep surroundings clean"],
+      "medicines": [
+        {
+          "name": "Non-sedating Antihistamine",
+          "purpose": "Allergy relief",
+          "type": "OTC",
+          "warnings": ["Check kidney and liver health", "Check pregnancy suitability"]
+        }
+      ],
+      "home_remedies": ["Wash face", "Clean bedding", "Reduce dust"],
+      "doctor_consultation": ["Persistent symptoms", "Sleep disturbance"],
+      "emergency_signs": ["Throat swelling", "Severe breathing difficulty"]
+    },
+    {
+      "id": "D009",
+      "name": "Urinary Tract Infection",
+      "symptoms": ["burning urination", "frequent urination", "lower abdominal pain"],
+      "causes": ["bacterial infection"],
+      "severity": "moderate",
+      "suggestions": ["Seek medical assessment", "Urine testing may be necessary"],
+      "medicines": [
+        {
+          "name": "Clinician-selected Antibiotic",
+          "purpose": "Treat bacterial infection",
+          "type": "Prescription",
+          "warnings": ["Requires medical prescription", "Check allergies and kidney function"]
+        }
+      ],
+      "home_remedies": ["Drink adequate water", "Maintain hygiene", "Avoid delaying urination"],
+      "doctor_consultation": ["Burning urination", "Blood in urine", "Pregnancy"],
+      "emergency_signs": ["Fever with chills and flank pain", "Confusion"]
+    },
+    {
+      "id": "D010",
+      "name": "Dengue",
+      "symptoms": ["high fever", "headache", "pain behind eyes", "joint pain", "rash"],
+      "causes": ["dengue virus", "infected mosquito bites"],
+      "severity": "high",
+      "suggestions": ["Seek medical assessment", "Get appropriate testing", "Monitor hydration"],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "purpose": "Fever relief",
+          "type": "Clinician-guided",
+          "warnings": ["Avoid aspirin", "Avoid ibuprofen", "Check liver health"]
+        }
+      ],
+      "home_remedies": ["Rest", "Drink adequate fluids", "Use mosquito protection"],
+      "doctor_consultation": ["Suspected dengue", "Persistent vomiting", "Abdominal pain"],
+      "emergency_signs": ["Bleeding", "Severe abdominal pain", "Difficulty breathing", "Extreme tiredness"]
+    }
+  ],
+  "global_safety_rules": [
+    "Never automatically prescribe prescription medicines",
+    "Check patient age",
+    "Check allergies",
+    "Check pregnancy and breastfeeding status",
+    "Check existing medical conditions",
+    "Check medicine interactions",
+    "Emergency symptoms override ordinary symptom matching",
+    "Never present symptom matching as a confirmed diagnosis"
+  ]
+}
